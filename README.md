@@ -1,0 +1,2 @@
+# Wide-Area-Network-Design-Implementation-Technical-Proposal-
+Designed and proposed a comprehensive WAN solution for a multinational company. The project involved BGP configuration for dynamic routing with dual-ISP redundancy, VRF implementation for departmental traffic isolation (Finance, Engineering, Sales), Policy-Based Routing (PBR) and IP SLA for intelligent failover, and MPLS/leased-line optimization.
